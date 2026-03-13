@@ -1,0 +1,8 @@
+New-Item main.py -Force
+New-Item database.py -Force
+New-Item models\user.py -Force
+New-Item models\attendance.py -Force
+New-Item routers\auth.py -Force
+New-Item routers\classes.py -Force
+New-Item routers\attendance.py -Force
+New-Item services\alert.py -Force
